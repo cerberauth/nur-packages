@@ -9,12 +9,12 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0pr6ih3vbb945wv6qzsi0bkca7281g682mrlydqiijf4npdidgxf";
-    x86_64-linux = "1r2nnypl12gn56939km38d7dsyw2naf392qh6bccmzskqrl9lncr";
-    armv7l-linux = "0zzkwar138di7181q2ywaav8d15r2a9786rpklsmlyndd8kmnp4p";
-    aarch64-linux = "1734ya7gzl85p2m961m2wfwajjx3aqw1f4j269asjc0bhj06drrn";
-    x86_64-darwin = "0i8qpdnpz8qrvhlyv66757jwqbaz436iisngwdff1fxwq1pxjknb";
-    aarch64-darwin = "0i8qpdnpz8qrvhlyv66757jwqbaz436iisngwdff1fxwq1pxjknb";
+    i686-linux = "1zrl170cm1niphhkgwif36mhgy52hcd3pd98zwf7yy89z5l9z4w4";
+    x86_64-linux = "0f6z2bf18svgxiwypp170gk9bx6r1gnikl8xks6ciwm5qgqk3ajd";
+    armv7l-linux = "1ph2pmqdfv4pba9d6465ncwn01crcq7rdf1z0lzq4axjjs3i6jhn";
+    aarch64-linux = "0r16mfdyrkby4pzfl686j28xp7s4drx4g558d11981a00mxz7mms";
+    x86_64-darwin = "0xmipwlajvaswdfmgm5q4z6lx7his8is0gr68d2jmn9mwv7i9nnc";
+    aarch64-darwin = "0xmipwlajvaswdfmgm5q4z6lx7his8is0gr68d2jmn9mwv7i9nnc";
   };
 
   urlMap = {
