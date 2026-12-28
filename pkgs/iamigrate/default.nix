@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "04wra5qhvw5i8daziyd22nbgjly74x52l8hpp4n2kmzspydzm9gn";
-    x86_64-linux = "1cg319ybg1r828b40hdx93vbk9x7qrs8fb136mpww0k909bisifm";
-    armv7l-linux = "15xxg8mdlrsn802xk74yyx2plra4dki066rv6nhl4m2ijii96xy8";
-    aarch64-linux = "1khwwwlh10yazxajf3cnqmgzkrgcqr6kmin9vgfqnkj85783fyga";
-    x86_64-darwin = "1ghyj5cdxrv0qy93a0wfnljkwii5z5gbjs4j0qagd1s0nf3l3l9a";
-    aarch64-darwin = "1ghyj5cdxrv0qy93a0wfnljkwii5z5gbjs4j0qagd1s0nf3l3l9a";
+    i686-linux = "0nxrrdrpwm7f34qs62hxycsld6hsk8byf282qf2lhbpwbziw6602";
+    x86_64-linux = "02zgz1iznd2dmwpybafvr6k263n3xdhkr61dg3n2wpcvdla4f9my";
+    armv7l-linux = "1f6qwnv0iin8399p431wc5lf96far0qcfsvbndvi5kq9d6qbszh4";
+    aarch64-linux = "1hpxl4p3l0k060zfxbxx27mcj8pimi0gfalmdbd8zhrpnln1d6d0";
+    x86_64-darwin = "052yj9db0srrbrxg95l1ym8h8iccviavr1z06ilm5x0lfqa6q7wd";
+    aarch64-darwin = "052yj9db0srrbrxg95l1ym8h8iccviavr1z06ilm5x0lfqa6q7wd";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Darwin_all.tar.gz";
-    aarch64-darwin = "https://github.com/cerberauth/iamigrate/releases/download/v0.4.0/iamigrate_Darwin_all.tar.gz";
+    i686-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Darwin_all.tar.gz";
+    aarch64-darwin = "https://github.com/cerberauth/iamigrate/releases/download/v0.5.0/iamigrate_Darwin_all.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "iamigrate";
-  version = "0.4.0";
+  version = "0.5.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
